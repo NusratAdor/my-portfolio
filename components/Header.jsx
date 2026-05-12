@@ -61,12 +61,13 @@ export default function Header() {
         </a>
 
         <a
-          href="https://drive.google.com/your-resume-link"
-          target="_blank"
-          className="px-8 py-3 rounded-full border border-gray-300 dark:border-white/15 text-sm font-medium"
-        >
-          Resume
-        </a>
+  href="/resume/Nusrat-Ador-Resume.pdf"
+  target="_blank"
+  rel="noopener noreferrer"
+  className="px-8 py-3 rounded-full border border-gray-300 dark:border-white/15 text-sm font-medium hover:bg-gray-100 dark:hover:bg-white/10 transition"
+>
+  Resume
+</a>
       </div>
 
       {/* Status */}
