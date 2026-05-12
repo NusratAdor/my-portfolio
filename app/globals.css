@@ -1,0 +1,66 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+::selection {
+  background: #c084fc;
+  color: white;
+}
+
+@layer utilities {
+  .section-container {
+    @apply w-full px-6 sm:px-10 lg:px-[10%];
+  }
+
+  .section-spacing {
+    @apply py-24 lg:py-32;
+  }
+
+  .heading-xl {
+    @apply text-4xl sm:text-5xl lg:text-7xl leading-tight font-semibold;
+  }
+
+  .heading-lg {
+    @apply text-3xl sm:text-4xl lg:text-5xl font-semibold;
+  }
+
+  .text-muted {
+    @apply text-gray-600 dark:text-white/65;
+  }
+
+  .card-dark {
+    @apply bg-white dark:bg-white/[0.03] border border-gray-200 dark:border-white/10;
+  }
+}
+
+
+
+.typing-cursor {
+  display: inline-block;
+  width: 2px;
+  height: 1.1em;
+  background-color: currentColor;
+  margin-left: 4px;
+  animation: blink 0.8s infinite;
+  transform: translateY(1px);
+}
+
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}
+
+
